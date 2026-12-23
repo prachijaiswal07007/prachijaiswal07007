@@ -2,7 +2,8 @@
 <h1 align="center">Hi 👋, I'm prachi jaiswal</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
-<img align="right" width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/35ee6cb0-02a9-474e-b35e-59a8f1cf3e78" />
+<img align="right" width="400" height="300" alt="image" src="https://camo.githubusercontent.com/83c9ee3f9940499234cb9df7f1c47d8d8ea66305429531e9796f22587e18f45c/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966" />
+
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=prachijaiswal07007&label=Profile%20views&color=0e75b6&style=flat" alt="prachijaiswal07007" /> </p>
 
