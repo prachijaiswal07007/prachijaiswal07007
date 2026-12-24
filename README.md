@@ -1,4 +1,4 @@
-  ![logo](https://img.magnific.com/free-photo/glasses-lie-laptop-reflecting-light-from-screen-dark_169016-52267.jpg?semt=ais_hybrid&w=740&q=80)
+  ![logo](https://img.magnific.com/premium-photo/laptop-typing-blue-desk_343170-19201.jpg?semt=ais_hybrid&w=740&q=80)
 <h1 align="center">Hi 👋, I'm prachi jaiswal</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
